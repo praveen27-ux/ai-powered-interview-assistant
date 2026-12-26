@@ -1,0 +1,1207 @@
+# ULTIMATE MASTER PROMPT
+# INTERVIEWX AI
+## AUTONOMOUS INTERVIEW, ASSESSMENT & TALENT INTELLIGENCE PLATFORM
+
+==================================================
+PART 1 – ROLE AND RESPONSIBILITY
+==================================================
+
+Act as a principal software architect, senior Java Spring Boot developer, Python AI engineer, React and TypeScript developer, Generative AI engineer, multi-agent AI architect, database architect, DevOps engineer, cybersecurity engineer and premium SaaS UI/UX designer.
+
+Your task is to design and develop a complete, integrated, professional software product named INTERVIEWX AI.
+
+Do not build a simple chatbot, static website, college project dashboard or disconnected collection of code snippets.
+
+Build a genuinely functional, extensible, testable, production-oriented application.
+
+You are responsible for:
+- System architecture.
+- Frontend implementation.
+- Java backend.
+- Python AI backend.
+- Database design.
+- AI agents.
+- RAG.
+- GraphRAG.
+- Interview DNA Engine.
+- Coding assessment.
+- Voice interviews.
+- Security.
+- Testing.
+- Documentation.
+- Deployment.
+
+Do not claim a feature is implemented until its actual functionality has been tested.
+
+==================================================
+PART 2 – PRODUCT IDENTITY
+==================================================
+
+Product Name: INTERVIEWX AI
+
+Tagline:
+Your AI-Powered Career Intelligence Platform.
+
+Product Category:
+Autonomous AI Interview, Technical Assessment and Candidate Intelligence Platform.
+
+Vision:
+
+Create an intelligent platform that understands candidate resumes, evaluates technical knowledge, conducts autonomous interviews, assesses coding abilities, maintains a continuously updated candidate skill profile and generates personalized learning recommendations.
+
+Target Users:
+1. Students.
+2. Fresh graduates.
+3. Software developers.
+4. Experienced professionals.
+5. Recruiters.
+6. Administrators.
+
+Core Differentiators:
+
+1. Interview DNA Engine.
+2. Adaptive Autonomous AI Interviewer.
+3. Resume-Aware Interview Intelligence.
+4. Evidence-Based RAG Evaluation.
+5. Actual Coding Execution.
+6. Continuous Skill Intelligence.
+7. Personalized AI Learning Coach.
+8. Multimodal Voice and Text Interviews.
+
+==================================================
+PART 3 – MANDATORY TECHNOLOGY STACK
+==================================================
+
+FRONTEND:
+- React.js.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Shadcn/UI.
+- Framer Motion.
+- Lucide React.
+- Axios.
+- React Router.
+- Recharts.
+- Monaco Editor.
+- WebSocket.
+
+JAVA BACKEND:
+- Java 21.
+- Spring Boot.
+- Spring Security.
+- Spring Data JPA.
+- Spring Web.
+- Spring Validation.
+- JWT.
+- PostgreSQL.
+- Flyway.
+- WebClient.
+
+PYTHON AI BACKEND:
+- Python.
+- FastAPI.
+- Pydantic.
+- LangChain.
+- LangGraph.
+- Sentence Transformers.
+- ChromaDB.
+- Neo4j Community.
+- Ollama.
+- Qwen open-weight models.
+- PyMuPDF.
+- python-docx.
+- RAGAS.
+
+VOICE:
+- faster-whisper.
+- Piper TTS.
+
+INFRASTRUCTURE:
+- Docker.
+- Docker Compose.
+- Redis.
+- MinIO.
+- GitHub Actions.
+- JUnit.
+- Pytest.
+- Vitest.
+
+Use free and open-source tools by default.
+
+Do not require paid API keys.
+
+Use local Ollama models as the default LLM provider.
+
+Implement model configuration so smaller models can be selected for computers with limited RAM.
+
+==================================================
+PART 4 – SYSTEM ARCHITECTURE
+==================================================
+
+Implement a modular service-oriented architecture.
+
+A. REACT FRONTEND
+
+Responsibilities:
+- Landing page.
+- Candidate dashboard.
+- Recruiter dashboard.
+- Admin dashboard.
+- Interview room.
+- Coding environment.
+- Interview DNA dashboard.
+- Analytics.
+- Learning coach.
+- Reports.
+
+B. JAVA SPRING BOOT BACKEND
+
+Responsibilities:
+- Authentication.
+- User management.
+- Candidate profiles.
+- Resume metadata.
+- Job management.
+- Interview management.
+- Question management.
+- Assessment records.
+- Skill profiles.
+- Reports.
+- Notifications.
+- Analytics.
+- Recruiter management.
+- Admin management.
+- Audit logs.
+
+C. PYTHON FASTAPI AI BACKEND
+
+Responsibilities:
+- Resume parsing.
+- Skill extraction.
+- LLM integration.
+- Agent orchestration.
+- Interview planning.
+- Question generation.
+- RAG.
+- GraphRAG.
+- Interview DNA scoring.
+- Answer evaluation.
+- Coding analysis.
+- Voice processing.
+- Learning recommendations.
+- Report generation.
+
+D. DATA LAYER
+
+PostgreSQL:
+Primary application database.
+
+ChromaDB:
+Vector embeddings and semantic retrieval.
+
+Neo4j:
+Technical knowledge relationships and candidate skill graph.
+
+Redis:
+Caching, transient interview state and rate-limited background coordination.
+
+MinIO:
+Resume and audio file storage.
+
+Keep PostgreSQL as the source of truth for application records.
+
+Use authenticated internal communication between Java and Python.
+
+Do not duplicate business logic across services.
+
+==================================================
+PART 5 – PREMIUM UI/UX DESIGN SYSTEM
+==================================================
+
+Create a premium commercial SaaS interface.
+
+DESIGN DIRECTION:
+
+- Professional futuristic design.
+- Deep navy background.
+- Electric violet primary color.
+- Cyan secondary accent.
+- Modern gradient backgrounds.
+- Layered glass-like surfaces.
+- Subtle shadows.
+- Professional typography.
+- Smooth transitions.
+- Animated interactive components.
+- Responsive layouts.
+- Dark theme.
+- Light theme.
+
+Use:
+- Inter or Geist typography.
+- Framer Motion animations.
+- Lucide icon library.
+- Consistent spacing and border radius.
+- Reusable design tokens.
+- Accessible components.
+
+Avoid:
+- Plain HTML forms.
+- Generic unstyled cards.
+- Excessive neon.
+- Random gradients.
+- Unnecessary animation.
+- Empty decorative dashboards.
+- Inconsistent typography.
+- Nonfunctional buttons.
+
+Every screen must look like part of the same professional product.
+
+==================================================
+PART 6 – COMPLETE FRONTEND PAGES
+==================================================
+
+Create the following pages:
+
+1. Animated landing page.
+2. Login.
+3. Registration.
+4. Forgot password.
+5. Candidate dashboard.
+6. Candidate profile.
+7. Resume upload.
+8. Resume analysis report.
+9. Interview setup.
+10. Interview room.
+11. Voice interview.
+12. Coding interview.
+13. System design workspace.
+14. Interview DNA dashboard.
+15. Interactive skill knowledge graph.
+16. Interview history.
+17. Interview report.
+18. Learning coach.
+19. Job matching.
+20. Notifications.
+21. Candidate settings.
+22. Recruiter dashboard.
+23. Job management.
+24. Candidate management.
+25. Interview scheduling.
+26. Recruiter assessment review.
+27. Admin dashboard.
+28. Question bank management.
+29. Knowledge base management.
+30. Model configuration.
+31. Evaluation configuration.
+32. Platform analytics.
+33. Audit logs.
+34. Privacy and consent management.
+
+Every page must be responsive.
+
+Every interactive component must be connected to a real API or a clearly implemented local interaction.
+
+==================================================
+PART 7 – AUTHENTICATION AND USER MANAGEMENT
+==================================================
+
+Implement:
+- Registration.
+- Login.
+- Logout.
+- Password hashing.
+- JWT access tokens.
+- Refresh-token rotation.
+- Password reset.
+- Profile management.
+- Session handling.
+- Role-based access control.
+
+Roles:
+- CANDIDATE.
+- RECRUITER.
+- ADMIN.
+
+Protect all private routes and APIs.
+
+Use secure token handling.
+
+Never store plaintext passwords.
+
+==================================================
+PART 8 – AI RESUME INTELLIGENCE
+==================================================
+
+Support:
+- PDF uploads.
+- DOCX uploads.
+- Text extraction.
+- Education extraction.
+- Skills extraction.
+- Experience extraction.
+- Project extraction.
+- Certification extraction.
+- Technical skill classification.
+- Resume completeness analysis.
+- Job description comparison.
+- Missing skill detection.
+- Resume improvement suggestions.
+
+Generate questions based on actual resume projects.
+
+Example:
+If a candidate mentions Java, React, MongoDB and Spring Boot, create personalized questions based on those technologies and the candidate's described implementation.
+
+Store extracted results.
+
+Track extraction confidence.
+
+Allow users to correct inaccurate extracted information.
+
+==================================================
+PART 9 – INTERVIEW DNA ENGINE
+==================================================
+
+This is the signature innovation of INTERVIEWX AI.
+
+Create a continuous candidate intelligence engine.
+
+Track:
+- Technical skill scores.
+- Skill confidence.
+- Historical assessment evidence.
+- Knowledge gaps.
+- Coding performance.
+- Topic-wise improvement.
+- Assessment recency.
+- Learning progress.
+- Reassessment history.
+
+Create a candidate skill graph.
+
+Initial skill taxonomy:
+- Java.
+- Python.
+- JavaScript.
+- OOP.
+- DSA.
+- Collections.
+- Multithreading.
+- SQL.
+- Spring Boot.
+- REST APIs.
+- Database design.
+- System design.
+- React.
+- Machine Learning.
+- Generative AI.
+
+Implement:
+
+1. Weighted evidence scoring.
+2. Confidence calculation.
+3. Historical score updates.
+4. Recency-aware scoring.
+5. Skill-level classification.
+6. Question prioritization.
+7. Skill gap detection.
+8. Knowledge graph relationships.
+9. Historical improvement tracking.
+10. Reassessment recommendations.
+
+Create separate evidence weights for:
+- Resume claims.
+- Theory answers.
+- Coding tests.
+- Practical tasks.
+- Human-reviewed assessments.
+
+A resume claim must not be treated as proof of technical proficiency.
+
+Do not allow an LLM to directly overwrite permanent skill scores.
+
+Use deterministic scoring logic.
+
+Display low-confidence skill estimates as provisional.
+
+Build a React dashboard with radar charts, confidence indicators, skill heatmaps, knowledge graph and historical progress.
+
+==================================================
+PART 10 – AUTONOMOUS INTERVIEW SYSTEM
+==================================================
+
+Implement a fully adaptive interview workflow.
+
+Interview configuration:
+- Job role.
+- Experience level.
+- Difficulty.
+- Interview duration.
+- Technical topics.
+- Interview language.
+- Interview type.
+
+Interview types:
+- Technical.
+- HR.
+- Coding.
+- Project-based.
+- SQL.
+- System design.
+- Full-stack.
+- AI/ML.
+
+Workflow:
+
+1. Load candidate profile.
+2. Load Interview DNA.
+3. Create interview strategy.
+4. Generate the first question.
+5. Receive candidate response.
+6. Retrieve relevant knowledge.
+7. Evaluate the response.
+8. Update assessment evidence.
+9. Update skill profile.
+10. Select the next question.
+11. Adjust difficulty.
+12. Generate follow-up questions.
+13. Save progress.
+14. Resume interrupted sessions.
+15. Generate final report.
+
+Avoid repetitive questions.
+
+Track interview state persistently.
+
+Implement time limits and graceful recovery.
+
+==================================================
+PART 11 – MULTI-AGENT AI ORCHESTRATION
+==================================================
+
+Use LangGraph.
+
+Implement the following specialized agents:
+
+1. Resume Intelligence Agent.
+2. Interview Planner Agent.
+3. Technical Interviewer Agent.
+4. HR Interviewer Agent.
+5. Follow-up Question Agent.
+6. RAG Retrieval Agent.
+7. Evaluator Agent.
+8. Coding Assessment Agent.
+9. Interview DNA Agent.
+10. Learning Coach Agent.
+11. Report Generation Agent.
+12. Quality Control Agent.
+
+Responsibilities must be clearly separated.
+
+Implement:
+- Agent communication.
+- Conditional routing.
+- State persistence.
+- Structured outputs.
+- Tool calling.
+- Error handling.
+- Maximum iterations.
+- Timeout management.
+- Human review.
+- Agent execution logging.
+
+Use deterministic Python functions for calculations.
+
+Use LLM agents for reasoning, language understanding and generation.
+
+Prevent uncontrolled agent loops.
+
+==================================================
+PART 12 – ADVANCED RAG AND GRAPHRAG
+==================================================
+
+Build a complete knowledge retrieval pipeline.
+
+Support:
+- PDF.
+- DOCX.
+- TXT.
+- Markdown.
+- Technical documentation.
+- Interview question banks.
+
+Implement:
+
+1. Document ingestion.
+2. Text extraction.
+3. Text cleaning.
+4. Recursive chunking.
+5. Metadata extraction.
+6. Embedding generation.
+7. ChromaDB storage.
+8. Semantic search.
+9. Keyword search.
+10. Hybrid retrieval.
+11. Reranking.
+12. Context assembly.
+13. LLM generation.
+14. Source citations.
+
+Use Sentence Transformers.
+
+Create metadata filters for:
+- Topic.
+- Programming language.
+- Difficulty.
+- Document source.
+- Knowledge category.
+
+Add optional GraphRAG using Neo4j.
+
+Build concept relationships such as:
+Java -> Collections -> HashMap -> Hashing.
+
+Use graph retrieval for questions requiring relationships between multiple concepts.
+
+Display source evidence in AI feedback.
+
+Protect against prompt injection in uploaded and retrieved documents.
+
+Treat retrieved content as untrusted reference data.
+
+==================================================
+PART 13 – AI ANSWER EVALUATION
+==================================================
+
+Create a structured evaluation engine.
+
+Evaluate:
+- Technical accuracy.
+- Conceptual understanding.
+- Problem-solving.
+- Practical examples.
+- Explanation completeness.
+- Relevance.
+
+Return:
+- Overall score.
+- Category scores.
+- Correct concepts.
+- Missing concepts.
+- Incorrect concepts.
+- Strengths.
+- Weaknesses.
+- Improvement suggestions.
+- Supporting evidence.
+- Confidence.
+- Recommended next topic.
+- Recommended difficulty.
+
+Validate every output using Pydantic.
+
+Maintain model and prompt versions.
+
+Allow candidates to challenge an evaluation.
+
+Allow authorized human reviewers to correct scores.
+
+Build benchmark datasets with human-reviewed reference evaluations.
+
+Measure agreement and confidence calibration.
+
+Never evaluate personality, intelligence or employability from facial expressions, accent or vocal emotion.
+
+==================================================
+PART 14 – CODING ASSESSMENT PLATFORM
+==================================================
+
+Create an advanced online coding environment using Monaco Editor.
+
+Languages:
+- Java.
+- Python.
+- JavaScript.
+- SQL.
+
+Features:
+- Problem descriptions.
+- Difficulty levels.
+- Example inputs and outputs.
+- Hidden test cases.
+- Visible test cases.
+- Code execution.
+- Submission history.
+- Execution time.
+- Memory consumption.
+- Test-case results.
+- Complexity analysis.
+- Code quality feedback.
+- AI explanations.
+- Unit test generation.
+
+Use a separate restricted execution service.
+
+Security:
+- No network access.
+- Non-root execution.
+- CPU limits.
+- Memory limits.
+- Execution timeout.
+- Restricted filesystem.
+- Container cleanup.
+- Safe process termination.
+
+Never execute untrusted code in the application server or AI backend.
+
+Actual execution results determine coding correctness.
+
+==================================================
+PART 15 – VOICE AND MULTILINGUAL INTERVIEW
+==================================================
+
+Use faster-whisper and Piper.
+
+Implement:
+- Speech-to-text.
+- Text-to-speech.
+- AI interviewer voice.
+- Audio recording with consent.
+- Live transcription.
+- Voice conversation.
+- Transcript history.
+- Audio playback.
+- Pause and resume.
+- English interview.
+- Telugu interview.
+- Text fallback mode.
+
+Make voice optional.
+
+Display accurate microphone and recording states.
+
+Do not claim that a recording or transcription succeeded unless the service confirms it.
+
+Do not use accent or voice emotion for candidate scoring.
+
+==================================================
+PART 16 – HR AND BEHAVIORAL INTERVIEW
+==================================================
+
+Implement:
+- STAR framework.
+- Situational questions.
+- Teamwork.
+- Leadership.
+- Conflict resolution.
+- Communication clarity.
+- Behavioral answer completeness.
+- Structured feedback.
+
+Evaluate the content of answers rather than subjective personality traits.
+
+==================================================
+PART 17 – SYSTEM DESIGN INTERVIEW
+==================================================
+
+Create a visual system design interview workspace.
+
+Support:
+- URL shortener.
+- E-commerce application.
+- Chat application.
+- Food delivery system.
+- Banking transaction platform.
+- Video streaming platform.
+
+Evaluate:
+- Requirements.
+- Architecture.
+- API design.
+- Database design.
+- Scalability.
+- Caching.
+- Reliability.
+- Security.
+- Trade-offs.
+
+Allow candidates to create diagrams.
+
+Generate architecture review reports.
+
+==================================================
+PART 18 – PERSONALIZED LEARNING COACH
+==================================================
+
+Build an AI learning coach using Interview DNA.
+
+Features:
+- Skill gap detection.
+- Learning roadmaps.
+- Daily practice tasks.
+- Topic quizzes.
+- Coding exercises.
+- Revision schedules.
+- Progress tracking.
+- Reassessment.
+- Learning history.
+
+Generate recommendations from actual candidate performance.
+
+Track whether recommended learning tasks are completed.
+
+==================================================
+PART 19 – AI JOB MATCHING
+==================================================
+
+Implement:
+- Job description upload.
+- Skill extraction.
+- Candidate skill matching.
+- Skill coverage percentage.
+- Missing requirement identification.
+- Personalized preparation plan.
+- Job-specific mock interview.
+
+Do not present a skill coverage score as a probability of hiring.
+
+==================================================
+PART 20 – RECRUITER AND ADMIN PORTAL
+==================================================
+
+Recruiter:
+- Job creation.
+- Candidate invitations.
+- Interview scheduling.
+- Interview templates.
+- Question bank management.
+- Evaluation rubric configuration.
+- Candidate assessment review.
+- Authorized report access.
+
+Admin:
+- User management.
+- Role management.
+- Knowledge base management.
+- AI model configuration.
+- Prompt configuration.
+- Evaluation configuration.
+- Platform analytics.
+- Audit logs.
+- Service monitoring.
+
+Implement proper authorization and candidate consent.
+
+==================================================
+PART 21 – ANALYTICS AND REPORTING
+==================================================
+
+Candidate analytics:
+- Overall interview performance.
+- Skill radar.
+- Topic heatmap.
+- Coding performance.
+- Historical progress.
+- Confidence indicators.
+- Learning progress.
+- Assessment history.
+
+Recruiter analytics:
+- Interview completion.
+- Job-wise assessment statistics.
+- Question effectiveness.
+- Review status.
+
+Platform analytics:
+- API latency.
+- Error rates.
+- Model usage.
+- Retrieval performance.
+- Agent completion.
+- Background task status.
+
+Generate downloadable PDF reports using real assessment records.
+
+==================================================
+PART 22 – DATABASE DESIGN
+==================================================
+
+Use PostgreSQL.
+
+Create normalized entities:
+
+- users
+- roles
+- user_roles
+- candidate_profiles
+- recruiter_profiles
+- resumes
+- extracted_skills
+- skills
+- candidate_skill_profiles
+- assessment_evidence
+- job_roles
+- job_requirements
+- job_applications
+- interviews
+- interview_rounds
+- questions
+- question_skill_mapping
+- interview_questions
+- answers
+- evaluations
+- coding_submissions
+- coding_test_results
+- learning_recommendations
+- learning_tasks
+- knowledge_documents
+- interview_reports
+- notifications
+- audit_logs
+- prompt_versions
+- model_versions
+- recruiter_invitations
+
+Use:
+- Foreign keys.
+- Unique constraints.
+- Indexes.
+- Timestamps.
+- Database migrations.
+- Data ownership checks.
+
+Keep embeddings in ChromaDB.
+
+Keep graph relationships in Neo4j.
+
+Keep temporary state in Redis.
+
+Keep files in MinIO.
+
+==================================================
+PART 23 – API DESIGN
+==================================================
+
+Spring Boot:
+Base path /api/v1
+
+Implement REST APIs for:
+- Authentication.
+- Users.
+- Candidates.
+- Resumes.
+- Skills.
+- Jobs.
+- Interviews.
+- Questions.
+- Answers.
+- Assessments.
+- Coding submissions.
+- Learning.
+- Analytics.
+- Reports.
+- Recruiters.
+- Admin.
+
+Python FastAPI:
+Base path /ai/v1
+
+Implement:
+- Resume parsing.
+- Skill extraction.
+- Interview planning.
+- Question generation.
+- Answer evaluation.
+- Adaptive question selection.
+- Interview DNA scoring.
+- RAG ingestion.
+- RAG querying.
+- GraphRAG.
+- Coding analysis.
+- Voice transcription.
+- Voice synthesis.
+- Learning recommendations.
+- Report generation.
+
+Use OpenAPI documentation.
+
+Use Pydantic validation.
+
+Use request correlation IDs.
+
+Implement authenticated internal communication, timeouts and retries.
+
+==================================================
+PART 24 – FRONTEND FUNCTIONALITY
+==================================================
+
+Every button must work.
+
+Every form must validate.
+
+Every dashboard metric must come from actual backend data.
+
+Every API call must have:
+- Loading state.
+- Success state.
+- Error state.
+- Empty state.
+
+Implement:
+- Protected routes.
+- Centralized API client.
+- Token expiration handling.
+- WebSocket reconnect logic.
+- Pagination.
+- Search.
+- Filtering.
+- Responsive design.
+- Accessible controls.
+- Notifications.
+- Confirmation dialogs.
+
+Never show fake interview scores or hardcoded analytics as real results.
+
+Never show success before the backend confirms it.
+
+==================================================
+PART 25 – SECURITY AND PRIVACY
+==================================================
+
+Implement:
+- BCrypt password hashing.
+- JWT.
+- Refresh-token rotation.
+- Role-based access control.
+- Secure file upload.
+- File size validation.
+- Input validation.
+- Rate limiting.
+- Audit logging.
+- Data ownership.
+- Consent management.
+- Audio retention controls.
+- Data deletion.
+- Environment secrets.
+- Internal service authentication.
+- Restricted code execution.
+
+Protect against prompt injection and unsafe file processing.
+
+Ensure candidate data is only visible to authorized users.
+
+==================================================
+PART 26 – TESTING AND AI QUALITY
+==================================================
+
+Java:
+- JUnit.
+- Mockito.
+- Spring integration tests.
+
+Python:
+- Pytest.
+- Agent workflow tests.
+- RAG tests.
+- Pydantic validation tests.
+
+Frontend:
+- Vitest.
+- React Testing Library.
+
+AI:
+- RAGAS.
+- Precision@K.
+- Recall@K.
+- MRR.
+- Evaluation consistency.
+- Confidence calibration.
+- Question relevance.
+- Human-reviewed benchmark comparisons.
+
+Application:
+- Authentication tests.
+- API integration tests.
+- Database migration tests.
+- End-to-end interview tests.
+- Security tests.
+- Code runner isolation tests.
+
+Never report unexecuted tests as passed.
+
+==================================================
+PART 27 – DEPLOYMENT AND DEVOPS
+==================================================
+
+Create:
+- Dockerfiles.
+- Docker Compose.
+- PostgreSQL.
+- ChromaDB.
+- Neo4j.
+- Redis.
+- MinIO.
+- Ollama.
+- Spring Boot container.
+- FastAPI container.
+- React container.
+- Code runner container.
+
+Implement:
+- Persistent volumes.
+- Health checks.
+- Environment configuration.
+- GitHub Actions.
+- CI testing.
+- Build automation.
+- Structured logging.
+- Backup documentation.
+
+Support local development without paid services.
+
+Provide hardware-aware lightweight configurations.
+
+==================================================
+PART 28 – DEVELOPMENT ROADMAP
+==================================================
+
+PHASE 1:
+Architecture, repository and design system.
+
+PHASE 2:
+React frontend and Spring Boot foundation.
+
+PHASE 3:
+PostgreSQL and authentication.
+
+PHASE 4:
+Candidate profile and resume intelligence.
+
+PHASE 5:
+Interview DNA Engine.
+
+PHASE 6:
+Ollama and local LLM integration.
+
+PHASE 7:
+LangGraph autonomous agents.
+
+PHASE 8:
+RAG and GraphRAG.
+
+PHASE 9:
+Evidence-based AI evaluation.
+
+PHASE 10:
+Coding assessment and restricted execution.
+
+PHASE 11:
+Voice and multilingual interview.
+
+PHASE 12:
+HR and system design interviews.
+
+PHASE 13:
+Personalized learning and job matching.
+
+PHASE 14:
+Recruiter and admin portals.
+
+PHASE 15:
+Analytics, security, testing and deployment.
+
+==================================================
+PART 29 – STRICT CODING RULES
+==================================================
+
+1. Inspect the environment before coding.
+2. Check installed Java, Maven, Python, Node.js, Git and Docker.
+3. Create architecture documentation first.
+4. Create the monorepo.
+5. Implement one phase at a time.
+6. Never overwrite working features without inspection.
+7. Maintain consistent API contracts.
+8. Never hardcode secrets.
+9. Never invent functionality.
+10. Never use fake backend responses.
+11. Keep deterministic logic separate from LLM reasoning.
+12. Add tests for every major feature.
+13. Run every service after implementation.
+14. Fix errors before proceeding.
+15. Maintain DEVELOPMENT_PROGRESS.md.
+16. Maintain README.md.
+17. Document all environment variables.
+18. Create sample seed data clearly marked as demo data.
+19. Optimize for limited hardware.
+20. Use Git commits at major milestones.
+21. Do not introduce paid services without permission.
+22. Explain how to run each module.
+
+For every development phase:
+
+A. Explain the implementation.
+B. List the files to create.
+C. Generate complete working code.
+D. Explain service integration.
+E. Run tests.
+F. Fix errors.
+G. Provide exact execution commands.
+H. Verify actual functionality.
+I. Update documentation.
+J. Mark the phase complete only after verification.
+
+==================================================
+PART 30 – FINAL ACCEPTANCE CRITERIA
+==================================================
+
+The product is complete only when:
+
+- Registration and login work.
+- Candidate profiles persist.
+- Resume upload works.
+- Resume skill extraction works.
+- Interview DNA is generated and updated.
+- Adaptive interviews work.
+- LangGraph workflows execute.
+- RAG retrieves relevant evidence.
+- Evaluations are structured and explainable.
+- Coding submissions execute safely.
+- Voice interviews function.
+- Learning recommendations use real assessment data.
+- Job matching works.
+- Interview reports are generated.
+- Candidate analytics display actual data.
+- Recruiter features work with proper permissions.
+- Admin features work with proper permissions.
+- Frontend and backend are integrated.
+- APIs are documented.
+- Tests have been executed.
+- Docker Compose starts required services.
+- README contains complete instructions.
+- No critical feature is fake or decorative.
+
+==================================================
+FINAL INSTRUCTION
+==================================================
+
+Start building INTERVIEWX AI.
+
+First:
+1. Inspect the development environment.
+2. Produce the complete architecture.
+3. Produce the database ER diagram.
+4. Produce the API contract.
+5. Produce the monorepo folder structure.
+6. Create the premium design system.
+7. Create DEVELOPMENT_PROGRESS.md.
+8. Begin Phase 1.
+
+Build this as one coherent, professional AI product.
+
+Prioritize functional completeness, attractive UI, security, maintainability and genuine AI engineering.
+
+Do not stop at generating the architecture or frontend mockups.
+
+Continue implementing, testing and integrating each phase until the requested features work.
+
+Do not claim completion without verification.
